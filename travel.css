@@ -1,27 +1,46 @@
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
-#hero-section{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    height: 100vh;
-    background-image: url(https://cdn.wallpapersafari.com/53/11/wkOWzI.jpg);
-background-size: cover;
-font-size: 1.4rem;
+#hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  background-image: url(https://cdn.wallpapersafari.com/53/11/wkOWzI.jpg);
+  background-size: cover;
+  font-size: 1.4rem;
 }
-#btn-section{
-    height: 50px;
-    width: 70%;
-    background-color: rgba(127, 202, 239, 0.225);
-    border: none;
-
+#btn-section {
+  height: 50px;
+  width: 70%;
+  background-color: rgba(127, 202, 239, 0.225);
+  border: none;
 }
-#destination{
-display: grid;
-grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-margin-top: 80px;
+#destination {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  margin-top: 80px;
+}
+@media (max-width: 1160px) {
+  #destination {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+@media (max-width: 880px) {
+  #destination {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  #destination {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 350px) {
+  #destination {
+    grid-template-columns: 1fr;
+  }
 }
